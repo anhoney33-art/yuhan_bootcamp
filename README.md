@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35661251/README.md)
 # Design Handoff Checker
 
 디자이너가 개발팀에 디자인 산출물을 전달하기 전에 **완성도를 점검하고, 누락 항목을 관리하며, 개발 전달 가능 여부를 자동으로 판정**하는 웹 애플리케이션입니다.
